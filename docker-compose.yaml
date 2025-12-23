@@ -1,0 +1,12 @@
+services:
+  front:
+    build: 
+      dockerfile: ./docker/nginx/Dockerfile
+    ports:
+      - "8081:80"
+    networks:
+      - nginx-proxy-manager_default
+
+networks:
+  nginx-proxy-manager_default:
+    external: true
