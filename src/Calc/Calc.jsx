@@ -28,7 +28,7 @@ export default function Calc() {
                   label={core}
                   name='cpu'
                   value={core}
-                  onClick={(event) => setCpu(event.target.value)}
+                  onChange={(event) => setCpu(event.target.value)}
                   checked={core == cpu}
                 />
               ))}
@@ -41,7 +41,7 @@ export default function Calc() {
                   label={`${gb} Gb`}
                   name='mem'
                   value={gb}
-                  onClick={(event) => setMem(event.target.value)}
+                  onChange={(event) => setMem(event.target.value)}
                   checked={gb == mem}
                 />
               ))}
