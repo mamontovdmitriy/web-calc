@@ -10,6 +10,8 @@ export default function Home() {
 
       <div className='d-grid gap-2 my-2'>
         <Button variant="primary" href='/calc/'>Get started</Button>
+
+        <Button variant="secondary" href='/info/'>Get more info</Button>
       </div>
     </System>
   )
